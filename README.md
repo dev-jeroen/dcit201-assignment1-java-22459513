@@ -2,7 +2,7 @@
 
 - **Full Name:** Jeroen Nii Atchere Cobblah
 - **Student ID:** 22459513
-- **Public Repository:** https://github.com/<your-username>/dcit201-assignment1-java-22459513
+- **Public Repository:** https://github.com/dev-jeroen/dcit201-assignment1-java-22459513
 
 ## How to Run Each Question
 
