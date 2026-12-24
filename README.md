@@ -77,3 +77,4 @@ CampusAsset
 
 ## AI Usage Disclosure
 State whether you used any AI tool and how (for example, explaining concepts and compiler errors).
+I used AI tools to help explain some errors and also help me push the assignment to github
